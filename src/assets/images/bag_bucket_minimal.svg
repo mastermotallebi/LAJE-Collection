@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-bk" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f3f0ea"/>
+      <stop offset="100%" stop-color="#e5e0d5"/>
+    </linearGradient>
+    <linearGradient id="body-bk" x1="130" y1="98" x2="270" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5d6856"/>
+      <stop offset="100%" stop-color="#3f483a"/>
+    </linearGradient>
+    <filter id="sh-bk" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#12182b" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-bk)"/>
+  <rect y="232" width="400" height="68" fill="#ddd8cc"/>
+  <ellipse cx="200" cy="252" rx="82" ry="12" fill="#12182b" opacity="0.14"/>
+  <!-- Top handle -->
+  <path d="M150 112C156 54 244 54 250 112" stroke="#3f483a" stroke-width="10" stroke-linecap="round"/>
+  <g filter="url(#sh-bk)">
+    <!-- Bucket silhouette -->
+    <path d="M132 110H268L254 234C252 246 242 252 230 252H170C158 252 148 246 146 234L132 110Z" fill="url(#body-bk)"/>
+    <!-- Drawstring cuff -->
+    <path d="M132 110C156 122 244 122 268 110C264 96 250 92 200 92C150 92 136 96 132 110Z" fill="#6b7763"/>
+    <!-- Drawstring cord -->
+    <path d="M134 126C166 136 234 136 266 126" stroke="#d4c3a3" stroke-width="3" stroke-linecap="round"/>
+    <path d="M200 133L188 168M200 133L212 168" stroke="#d4c3a3" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="188" cy="170" r="4" fill="#d4c3a3"/>
+    <circle cx="212" cy="170" r="4" fill="#d4c3a3"/>
+    <!-- Base band -->
+    <path d="M148 228H252L254 234C252 246 242 252 230 252H170C158 252 148 246 146 234L148 228Z" fill="#31392d"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-wl" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f2ed"/>
+      <stop offset="100%" stop-color="#e5e1d8"/>
+    </linearGradient>
+    <linearGradient id="body-wl" x1="100" y1="95" x2="300" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e3170"/>
+      <stop offset="100%" stop-color="#111d47"/>
+    </linearGradient>
+    <filter id="sh-wl" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#12182b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-wl)"/>
+  <rect y="226" width="400" height="74" fill="#ded9ce"/>
+  <ellipse cx="200" cy="238" rx="100" ry="11" fill="#12182b" opacity="0.14"/>
+  <g filter="url(#sh-wl)">
+    <rect x="98" y="92" width="204" height="128" rx="18" fill="url(#body-wl)"/>
+    <!-- Envelope flap -->
+    <path d="M98 110C98 100 106 92 116 92H284C294 92 302 100 302 110V136L200 176L98 136V110Z" fill="#182962" stroke="#314996" stroke-width="1.5"/>
+    <!-- Card slot accent -->
+    <path d="M126 196H274" stroke="#2d448f" stroke-width="2" stroke-linecap="round"/>
+    <!-- Minimalist metallic snap -->
+    <circle cx="200" cy="166" r="10" fill="#dfc9a2"/>
+    <circle cx="200" cy="166" r="4" fill="#16265c"/>
+  </g>
+</svg>

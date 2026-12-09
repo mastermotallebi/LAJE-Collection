@@ -1,0 +1,33 @@
+<svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-qs" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5f3ef"/>
+      <stop offset="100%" stop-color="#e7e3da"/>
+    </linearGradient>
+    <linearGradient id="body-qs" x1="100" y1="115" x2="300" y2="235" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f5ef"/>
+      <stop offset="100%" stop-color="#e5dfd3"/>
+    </linearGradient>
+    <filter id="sh-qs" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="11" flood-color="#12182b" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-qs)"/>
+  <rect y="230" width="400" height="70" fill="#e0dbd0"/>
+  <ellipse cx="200" cy="242" rx="108" ry="12" fill="#12182b" opacity="0.12"/>
+  <!-- Baguette shoulder strap -->
+  <path d="M116 142C122 68 278 68 284 142" stroke="#16265c" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="116" cy="142" r="7" fill="#c9b48d"/>
+  <circle cx="284" cy="142" r="7" fill="#c9b48d"/>
+  <!-- Baguette body -->
+  <g filter="url(#sh-qs)">
+    <rect x="96" y="132" width="208" height="106" rx="34" fill="url(#body-qs)" stroke="#d2cabd" stroke-width="2"/>
+    <!-- Curved flap -->
+    <path d="M98 158C98 142 110 132 126 132H274C290 132 302 142 302 158V172C265 190 135 190 98 172V158Z" fill="#fbf9f5" stroke="#d5cec2" stroke-width="1.5"/>
+    <!-- Subtle quilted diagonal seams -->
+    <path d="M135 134L172 180M185 134L222 180M235 134L272 178M172 134L135 180M222 134L185 180M272 134L235 178" stroke="#dcd5c8" stroke-width="1" opacity="0.75"/>
+    <!-- Navy accent piping & clasp -->
+    <rect x="184" y="170" width="32" height="18" rx="9" fill="#16265c"/>
+    <rect x="193" y="176" width="14" height="6" rx="3" fill="#e5d4b3"/>
+  </g>
+</svg>

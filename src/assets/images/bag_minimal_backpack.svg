@@ -1,0 +1,37 @@
+<svg viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg-bp" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2efe9"/>
+      <stop offset="100%" stop-color="#e3dfd6"/>
+    </linearGradient>
+    <linearGradient id="body-bp" x1="125" y1="68" x2="275" y2="255" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1d2f6b"/>
+      <stop offset="100%" stop-color="#101b42"/>
+    </linearGradient>
+    <linearGradient id="flap-bp" x1="130" y1="72" x2="270" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#24387d"/>
+      <stop offset="100%" stop-color="#16265c"/>
+    </linearGradient>
+    <filter id="sh-bp" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#12182b" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg-bp)"/>
+  <rect y="232" width="400" height="68" fill="#ddd8ce"/>
+  <ellipse cx="200" cy="252" rx="88" ry="12" fill="#12182b" opacity="0.14"/>
+  <!-- Top handle -->
+  <path d="M174 74C174 52 226 52 226 74" stroke="#142254" stroke-width="10" stroke-linecap="round"/>
+  <!-- Backpack main body -->
+  <g filter="url(#sh-bp)">
+    <rect x="128" y="72" width="144" height="176" rx="28" fill="url(#body-bp)"/>
+    <!-- Front pocket -->
+    <rect x="145" y="166" width="110" height="62" rx="14" fill="#13204e" stroke="#2c438f" stroke-width="1.5"/>
+    <!-- Top flap -->
+    <path d="M128 96C128 80 140 70 156 70H244C260 70 272 80 272 96V138C272 150 262 158 250 158H150C138 158 128 150 128 138V96Z" fill="url(#flap-bp)"/>
+    <!-- Stitch line -->
+    <path d="M138 148H262" stroke="#3c55a3" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.7"/>
+    <!-- Minimal brushed clasp -->
+    <rect x="188" y="146" width="24" height="22" rx="5" fill="#d9c6a3" stroke="#9e8762" stroke-width="1.5"/>
+    <rect x="195" y="153" width="10" height="8" rx="2" fill="#16265c"/>
+  </g>
+</svg>
